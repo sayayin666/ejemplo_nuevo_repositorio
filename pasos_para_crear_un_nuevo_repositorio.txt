@@ -1,0 +1,50 @@
+1. crear una nueva carpeta donde se almacene el repositorio con el comando
+'mdir' y seguido de un espacio el nombre de la nueva carpeta.
+
+(opcional) = crear un nuevo archivo con el comando 'touch' y seguido de un e-
+spacio el nombre del archivo e importante colocar su respectiva extension se-
+guido del nombre un punto con cualquier extension (txt, js, py, html ...)
+
+2. ejecutar el comando 'git init' para inicializar la carpeta como un nuevo
+repositorio.
+
+3. pasar todas las cosas que hay en la carpeta al árbol de trabajo con el
+comando 'git add .', para posteriormente guardarlas dentro de un commit para
+luego poderlas subir a un repositorio remoto.
+
+para saber si hay cosas o no subidas al area/árbol de trabajo para posterior-
+mente guardarlas en un commit se ejecuta el comando 'git status', si hay ar-
+chivos en color rojo significa que no hay archivos agregados o subidos al
+área de trabajo,,,, pero si hay archivos de color verde significa que si hay
+archivos subidos o agregados al area de trabajo para posteriormente los que
+esten subidos al area de trabajo se puedan guardar con un commit.
+
+4. ejecutar el comando 'git commit -m "mensaje_opcional"', para guardar las co-
+sas que ya antes habian estado subidas al area de trabajo.
+
+5. una vez guardadas las cosas se procede a crear un nuevo repositorio remoto
+mediante la pagina web: https://github.com/.
+
+6. una vez iniciado sesion con la cuenta de google en github se porcede a
+crear un nuevo repositorio haciendo click sobre el icono de la imagen de
+usuario y seleccionar la opcion de repositorios,,,, damos click en el boton
+de color verde nombrado como 'nuevo/new'.
+
+7. colocamos un nuevo nombre a nuestro repositorio remoto, el que queramos.
+
+(opcional) = si quiero que mi repositorio sea público o privado doy click en
+la opcion desplegable de 'public/publico', y se selecciona la opcion que mas
+se ajuste con tu preferencia.
+
+8. damos click en 'crear nuevo repositorio'.
+
+9. una vez creado nuestro repositorio remoto se procede a anclar nuestro
+repositorio local con nuestro repositorio remoto haciendo uso del comando
+'git remote add origin URL_de_nuestro_repositorio_remoto' en nuestra terminal
+de git bash.
+
+10. por ultimo ejecutamos el comando 'git push -u origin master,,,,, este
+último comando hace que se suban todos los archivos guardados anteriormente
+en el commit ya antes creado a nuestro repositorio remoto.
+
+11. actualizar la pagina web que contenemos nuestro repositorio remoto.
