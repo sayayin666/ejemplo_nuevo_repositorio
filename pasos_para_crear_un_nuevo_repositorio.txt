@@ -47,4 +47,10 @@ de git bash.
 último comando hace que se suban todos los archivos guardados anteriormente
 en el commit ya antes creado a nuestro repositorio remoto.
 
-11. actualizar la pagina web que contenemos nuestro repositorio remoto.
+11. si vemos que se abre una interfaz de github es porque requiere una
+autenticacion,,,, damos click en el boton e color azul y procedemos a 
+diligenciar nuestras credenciales en la interfaz.
+
+12. una vez acabado el porceso de autenticacion podemos dar por terminado
+la union entre ambos repositorios y se procede a actualizar la pagina web que
+contiene nuestro repositorio remoto.
